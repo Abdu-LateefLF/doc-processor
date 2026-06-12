@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/doc_processor/__init__.py
+src/doc_processor/main.py
+src/doc_processor.egg-info/PKG-INFO
+src/doc_processor.egg-info/SOURCES.txt
+src/doc_processor.egg-info/dependency_links.txt
+src/doc_processor.egg-info/requires.txt
+src/doc_processor.egg-info/top_level.txt

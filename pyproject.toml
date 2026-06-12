@@ -1,0 +1,12 @@
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = ["setuptools>=68"]
+
+[project]
+dependencies = [
+  "langgraph",
+  "langchain",
+  "grandalf",
+]
+name = "doc-processor"
+version = "1.0.0"

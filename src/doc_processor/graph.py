@@ -22,9 +22,6 @@ builder.add_edge(START, "analyze_document")
 builder.add_edge("analyze_document", "extract_metadata")
 builder.add_edge("analyze_document", "extract_keywords")
 
-builder.add_edge("extract_metadata", "document_classification")
-builder.add_edge("extract_keywords", "document_classification")
-
 builder.add_edge(["extract_metadata", "extract_keywords"], "document_classification")
 
 builder.add_conditional_edges("document_classification", check_document_type, ["process_resume", "process_invoice", "process_unknown"])
